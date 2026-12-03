@@ -1,0 +1,1472 @@
+[
+ {
+  "bundle": "e247-representation-escape-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001527",
+  "sealed_at": "2026-12-01T11:27:12Z",
+  "sealed_merkle_root": "f0a7e1fc0cdabd0372decd615d603b76586aa86219d676277f7ee4a8d01a8c7d",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/"
+ },
+ {
+  "bundle": "e135-real-tier12-2026-12-01",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001335",
+  "sealed_at": "2026-12-01T01:03:07Z",
+  "sealed_merkle_root": "ab83287798965a69bbe22861ff0d0e482217b927b579f93f778a4fbba86ccd87",
+  "current_root_matches_seal": true,
+  "files": 13,
+  "live_url": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/"
+ },
+ {
+  "bundle": "e337-whole-class-certificate-2026-11-26",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000323",
+  "sealed_at": "2026-11-26T01:36:01Z",
+  "sealed_merkle_root": "c38d744a2dbbed715470eeed562efe2a42093f3b485de851655a0f94e3711b2f",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e337-whole-class-certificate-2026-11-26/"
+ },
+ {
+  "bundle": "e339-cost-of-trust-2026-11-26",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000314",
+  "sealed_at": "2026-11-26T00:34:55Z",
+  "sealed_merkle_root": "a811e5bafb4b6ca645541d6f08c2688960ae0a1d0c8d7ee4fcab6f93d55772b8",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e339-cost-of-trust-2026-11-26/"
+ },
+ {
+  "bundle": "e338-repeated-partitions-2026-11-26",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000313",
+  "sealed_at": "2026-11-26T00:33:05Z",
+  "sealed_merkle_root": "bcbe6282e3d79c59006fe6e740bc2b3c5d1e24c07de7dc5ef1b3ef8d6d80fe38",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e338-repeated-partitions-2026-11-26/"
+ },
+ {
+  "bundle": "e335-pre-purchase-verification-2026-11-26",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000312",
+  "sealed_at": "2026-11-26T00:05:37Z",
+  "sealed_merkle_root": "1198cd589fb95b7ed9ac877e6b0ea58f3e283c9e2951296a4853e13bf7d5dc8d",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e335-pre-purchase-verification-2026-11-26/"
+ },
+ {
+  "bundle": "e336-pooled-audit-2026-11-26",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000311",
+  "sealed_at": "2026-11-26T00:04:48Z",
+  "sealed_merkle_root": "24471f0f4d793ba3a6e69a8a90be20b6beb3ba541ca00f9783c9bf99dfb4e79b",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e336-pooled-audit-2026-11-26/"
+ },
+ {
+  "bundle": "e333-transition-closure-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000309",
+  "sealed_at": "2026-11-25T23:56:54Z",
+  "sealed_merkle_root": "16730de9db75c2afda46bffb4b49a80df39071bd0f91ecbd6c5413ba9ca76c6c",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e333-transition-closure-2026-11-25/"
+ },
+ {
+  "bundle": "e334-buying-disjointness-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000308",
+  "sealed_at": "2026-11-25T23:56:45Z",
+  "sealed_merkle_root": "e2b6f678f65595b8963639bb45a969486dd84947648f9c858fe4f2dfc015a820",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e334-buying-disjointness-2026-11-25/"
+ },
+ {
+  "bundle": "e333-audit-budget-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000304",
+  "sealed_at": "2026-11-25T23:47:51Z",
+  "sealed_merkle_root": "b502e3a0d9b95c42f816ba2a10acb0de653667e0a1719c67b1baddb9036ad956",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e333-audit-budget-2026-11-25/"
+ },
+ {
+  "bundle": "e332-sequential-certificate-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000300",
+  "sealed_at": "2026-11-25T23:35:55Z",
+  "sealed_merkle_root": "5f643838e13d39d6bb7ba4a76d1f3dc2237e34eeb2fdc8954419024d7a884431",
+  "current_root_matches_seal": true,
+  "files": 18,
+  "live_url": "https://clawx.click/evidence/e332-sequential-certificate-2026-11-25/"
+ },
+ {
+  "bundle": "e326-fallible-verifier-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000291",
+  "sealed_at": "2026-11-25T21:20:40Z",
+  "sealed_merkle_root": "8976f714ea5ddfd3ae4805b9dce8b4652259540160c252796af30aa39463e6d4",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e326-fallible-verifier-2026-11-25/"
+ },
+ {
+  "bundle": "e322-anchor-completeness-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000289",
+  "sealed_at": "2026-11-25T21:08:39Z",
+  "sealed_merkle_root": "cffdd93e29cf1ae1fb88e0b33e85ef3050b9af2c4baecbf7b3c4bd8bcdb7ec44",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e322-anchor-completeness-2026-11-25/"
+ },
+ {
+  "bundle": "e325-top-stack-normalized-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000288",
+  "sealed_at": "2026-11-25T21:06:34Z",
+  "sealed_merkle_root": "4d427ccd7b5ea01dcaf825ab3bccbecda0683dea9fdb38eb58240f72cc10e77f",
+  "current_root_matches_seal": true,
+  "files": 15,
+  "live_url": "https://clawx.click/evidence/e325-top-stack-normalized-2026-11-25/"
+ },
+ {
+  "bundle": "e324-fractional-hitting-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000286",
+  "sealed_at": "2026-11-25T21:03:23Z",
+  "sealed_merkle_root": "7e4c5807be508a2560bd85631547dc89ac6a4ae698fff2c7db9ef41bb6803a18",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e324-fractional-hitting-2026-11-25/"
+ },
+ {
+  "bundle": "e318-disjoint-cap-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000283",
+  "sealed_at": "2026-11-25T20:49:46Z",
+  "sealed_merkle_root": "4f24b487827c57aba8f149011c0dc905874e06c26e7d69c35ac1539873783ed0",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e318-disjoint-cap-2026-11-25/"
+ },
+ {
+  "bundle": "e321-threshold-selection-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000282",
+  "sealed_at": "2026-11-25T20:43:40Z",
+  "sealed_merkle_root": "6017c35941c4de1a5904a7d6e44ac44559ec2c96d7e247d92745035cb956a861",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e321-threshold-selection-2026-11-25/"
+ },
+ {
+  "bundle": "e314-unanimity-verified-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000281",
+  "sealed_at": "2026-11-25T20:24:57Z",
+  "sealed_merkle_root": "45800aa96eef9ee891a6a8b95113994ce4a8475139430252fc9e665ce95666fb",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e314-unanimity-verified-2026-11-25/"
+ },
+ {
+  "bundle": "e317-hitting-number-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000280",
+  "sealed_at": "2026-11-25T20:19:30Z",
+  "sealed_merkle_root": "a4d96243fe8838ca7c80c5b025040837ddeda030fe21ad0da9512e8a7f15dd2b",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e317-hitting-number-2026-11-25/"
+ },
+ {
+  "bundle": "e320-deferred-anchor-allocation-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000279",
+  "sealed_at": "2026-11-25T20:14:22Z",
+  "sealed_merkle_root": "64460f34fcc5ea7adfb0422effc995af22832773f349feea6e57ed39f97146af",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e320-deferred-anchor-allocation-2026-11-25/"
+ },
+ {
+  "bundle": "e313-escalation-ladder-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000278",
+  "sealed_at": "2026-11-25T20:04:01Z",
+  "sealed_merkle_root": "46cfffceb94298e5f36f8d7f524afa2b4b20287a2b57f0c793905c495341da9d",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e313-escalation-ladder-2026-11-25/"
+ },
+ {
+  "bundle": "e316-certificate-redundancy-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000277",
+  "sealed_at": "2026-11-25T19:59:37Z",
+  "sealed_merkle_root": "ec209a8786dc41cfbca567b835b9323552e65286111ee00e724bc5b3f4c493db",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e316-certificate-redundancy-2026-11-25/"
+ },
+ {
+  "bundle": "e312-corruption-budget-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000275",
+  "sealed_at": "2026-11-25T19:48:34Z",
+  "sealed_merkle_root": "0406a4a1318798bd416f495bdc01f9ed73a868de0b1905739dc117b7a2ca1da6",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e312-corruption-budget-2026-11-25/"
+ },
+ {
+  "bundle": "e309-cross-rule-resolution-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000274",
+  "sealed_at": "2026-11-25T19:19:54Z",
+  "sealed_merkle_root": "20781cc9a91b3da142dce12a612b68baf77130cc5a748f0650deb8726688b340",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e309-cross-rule-resolution-2026-11-25/"
+ },
+ {
+  "bundle": "e308-anchor-budget-scheduling-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000273",
+  "sealed_at": "2026-11-25T19:15:54Z",
+  "sealed_merkle_root": "e8d0b0ad873850ebf31dea4c4d88ec4f05c4ea1cda83f2cbf6531cbd9e4ca10f",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e308-anchor-budget-scheduling-2026-11-25/"
+ },
+ {
+  "bundle": "e311-audit-correlation-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000272",
+  "sealed_at": "2026-11-25T19:12:18Z",
+  "sealed_merkle_root": "209eb7f5f3e854d93fc3278c8a30fb2b1ea679c07e641c865a2d858c4d7c7774",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e311-audit-correlation-2026-11-25/"
+ },
+ {
+  "bundle": "e310-fallible-auditor-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000271",
+  "sealed_at": "2026-11-25T19:02:42Z",
+  "sealed_merkle_root": "9da57e0c5fb651c701ed9accece284e2ddc62fd6c414cb14f749d76e323d1f9a",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e310-fallible-auditor-2026-11-25/"
+ },
+ {
+  "bundle": "e306-certificate-identification-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000270",
+  "sealed_at": "2026-11-25T18:52:23Z",
+  "sealed_merkle_root": "63d85daa22406987a99b6c741552eb93bdd9ec55729755768f77a47e0676a8e8",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e306-certificate-identification-2026-11-25/"
+ },
+ {
+  "bundle": "e307-verification-budgeted-anchoring-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000268",
+  "sealed_at": "2026-11-25T18:49:50Z",
+  "sealed_merkle_root": "7403b5366e5bf08b5084516d20ce38630afe9f069664c4517d4ffcdf8dcaddf0",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e307-verification-budgeted-anchoring-2026-11-25/"
+ },
+ {
+  "bundle": "e305-rule-consensus-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000266",
+  "sealed_at": "2026-11-25T18:38:49Z",
+  "sealed_merkle_root": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e305-rule-consensus-2026-11-25/"
+ },
+ {
+  "bundle": "e303-warm-start-pinning-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000265",
+  "sealed_at": "2026-11-25T18:21:37Z",
+  "sealed_merkle_root": "3a8d2fe9256c729e401ab067bd5d16e7c7f9c667efb9c5f5f6b8f94b06605405",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e303-warm-start-pinning-2026-11-25/"
+ },
+ {
+  "bundle": "e301-adaptive-decoy-pinning-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000264",
+  "sealed_at": "2026-11-25T18:03:30Z",
+  "sealed_merkle_root": "d09ef2de24c90bf95942c57cb714a21e3ba05465bce6764d3ee7368ac5ce65f5",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e301-adaptive-decoy-pinning-2026-11-25/"
+ },
+ {
+  "bundle": "e302-cross-panel-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000263",
+  "sealed_at": "2026-11-25T17:59:47Z",
+  "sealed_merkle_root": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e302-cross-panel-2026-11-25/"
+ },
+ {
+  "bundle": "e299-trust-boundary-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000261",
+  "sealed_at": "2026-11-25T17:14:59Z",
+  "sealed_merkle_root": "7468ad8dabe1674b1e0f80b317c61ee61b03c2cc95e03c387fed97e6fb4a574d",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e299-trust-boundary-2026-11-25/"
+ },
+ {
+  "bundle": "e298-pinning-depth-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000259",
+  "sealed_at": "2026-11-25T16:49:54Z",
+  "sealed_merkle_root": "1ff16cbf9fe857dcef3ea34170faba0410d6eed2a64b5116aa01dbbc573742a8",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e298-pinning-depth-2026-11-25/"
+ },
+ {
+  "bundle": "e298-index-v5-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000258",
+  "sealed_at": "2026-11-25T16:37:43Z",
+  "sealed_merkle_root": "3d41b2b3bf7537dd43a25053f9f54981c19a89764c7b453ea173e9a2b31988da",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e298-index-v5-2026-11-25/"
+ },
+ {
+  "bundle": "e295-complete-version-space-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000256",
+  "sealed_at": "2026-11-25T16:31:55Z",
+  "sealed_merkle_root": "74dcecc65471db00f40ec2c61902c2c6de4d9b0b6d70ae946854dd5a8babb5b2",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e295-complete-version-space-2026-11-25/"
+ },
+ {
+  "bundle": "e296-hypothesis-pinning-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000255",
+  "sealed_at": "2026-11-25T16:30:19Z",
+  "sealed_merkle_root": "b1e2e063c938ea35d32a0c39f0f22b6f40d2b78b16ae1591f34b9344a0636ebd",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e296-hypothesis-pinning-2026-11-25/"
+ },
+ {
+  "bundle": "e297-claim-audit-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000254",
+  "sealed_at": "2026-11-25T16:27:44Z",
+  "sealed_merkle_root": "3fb78791d2b370986b98a64f15a5c7e76904ff0ae05805f36595dee61d6bb824",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e297-claim-audit-2026-11-25/"
+ },
+ {
+  "bundle": "e295-index-v4-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000253",
+  "sealed_at": "2026-11-25T16:21:26Z",
+  "sealed_merkle_root": "c11acaa337149d79337627ca18b65811180804103f1bf157f9698621303cbd1c",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e295-index-v4-2026-11-25/"
+ },
+ {
+  "bundle": "e280-frontier-benchmarks-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000252",
+  "sealed_at": "2026-11-25T16:11:07Z",
+  "sealed_merkle_root": "fa072752357df7bb2bd311e49832f612e254c562761dfcb52cc669947d6ed478",
+  "current_root_matches_seal": false,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e280-frontier-benchmarks-2026-11-25/"
+ },
+ {
+  "bundle": "e288-audit-scales-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000251",
+  "sealed_at": "2026-11-25T15:50:09Z",
+  "sealed_merkle_root": "49adddbbf9e8c3d9c2cf43c7d16d2754e3d227cde5dc4560ebfb26e5f1c301b9",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e288-audit-scales-2026-11-25/"
+ },
+ {
+  "bundle": "e294-correlated-crosschecks-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000249",
+  "sealed_at": "2026-11-25T15:41:37Z",
+  "sealed_merkle_root": "ba423a77178c5c5adacd54cce10e734eacce1e384efef089e26ca0931a3ad2f0",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e294-correlated-crosschecks-2026-11-25/"
+ },
+ {
+  "bundle": "e293-quorum-threshold-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000248",
+  "sealed_at": "2026-11-25T15:33:28Z",
+  "sealed_merkle_root": "29e36c44c68b722e5cad0412003efd80df18d21da6fc2a109acef79d0f7070c6",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e293-quorum-threshold-2026-11-25/"
+ },
+ {
+  "bundle": "e292-crosscheck-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000247",
+  "sealed_at": "2026-11-25T15:32:25Z",
+  "sealed_merkle_root": "41617810025001fba7615dedb8511fa23562951ed657c78731fdc692d426a718",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e292-crosscheck-2026-11-25/"
+ },
+ {
+  "bundle": "e291-correlated-anchors-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000246",
+  "sealed_at": "2026-11-25T15:20:06Z",
+  "sealed_merkle_root": "96a24abf1bb5456efa782754af4d9a018cdbfb95f3190f683684ce826fae63a8",
+  "current_root_matches_seal": true,
+  "files": 17,
+  "live_url": "https://clawx.click/evidence/e291-correlated-anchors-2026-11-25/"
+ },
+ {
+  "bundle": "e290-escalation-strength-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000245",
+  "sealed_at": "2026-11-25T15:17:14Z",
+  "sealed_merkle_root": "64a2c3c527ca38c90994a6e5b3f2a2668baae673540a1303d5fc788a4730896f",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e290-escalation-strength-2026-11-25/"
+ },
+ {
+  "bundle": "e289-boundary-cascade-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000244",
+  "sealed_at": "2026-11-25T15:05:23Z",
+  "sealed_merkle_root": "e51f6de350777709935debac5d7ad7e3406d082c7a20e21d3b656b46dec4550d",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e289-boundary-cascade-2026-11-25/"
+ },
+ {
+  "bundle": "e287-adaptive-collusion-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000243",
+  "sealed_at": "2026-11-25T15:01:40Z",
+  "sealed_merkle_root": "d6f1aa8a2f3b6bfa829a57bf536ba001347cb288204e538837431f14150810b6",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e287-adaptive-collusion-2026-11-25/"
+ },
+ {
+  "bundle": "e286-audit-strength-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000241",
+  "sealed_at": "2026-11-25T14:58:55Z",
+  "sealed_merkle_root": "9135a07774742a99063637cdfd115991901a900cd707fe7b032f093a7725bfe3",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e286-audit-strength-2026-11-25/"
+ },
+ {
+  "bundle": "e285-dedup-cross-audit-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000240",
+  "sealed_at": "2026-11-25T14:55:18Z",
+  "sealed_merkle_root": "0bf81a4a63ee42149fdfbe203ac31a5e45b4108471b59737069639993fc92610",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e285-dedup-cross-audit-2026-11-25/"
+ },
+ {
+  "bundle": "e284-cross-panel-audit-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000238",
+  "sealed_at": "2026-11-25T14:46:19Z",
+  "sealed_merkle_root": "7a09e3c74d96ef8747b9567cb58f2d629c42808ff09eccefb676993008f3021f",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e284-cross-panel-audit-2026-11-25/"
+ },
+ {
+  "bundle": "e283-audit-gated-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000237",
+  "sealed_at": "2026-11-25T14:44:58Z",
+  "sealed_merkle_root": "ac8338bab639015d1b2dc0c8bace24c377e6914cac9f94947471c05522f02497",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e283-audit-gated-2026-11-25/"
+ },
+ {
+  "bundle": "e282-four-oracle-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000236",
+  "sealed_at": "2026-11-25T14:38:05Z",
+  "sealed_merkle_root": "6a5ea9ff4fb27d2e706507ea03111894d7d31a93ca0f01521c9c6aa7a8532a1a",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e282-four-oracle-2026-11-25/"
+ },
+ {
+  "bundle": "e281-byzantine-oracle-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000235",
+  "sealed_at": "2026-11-25T14:22:28Z",
+  "sealed_merkle_root": "1cc449c66473944263fccad6732e0e5d0984cb2a8011d4605f3e53226b4f05ad",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e281-byzantine-oracle-2026-11-25/"
+ },
+ {
+  "bundle": "e275-model-prior-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000234",
+  "sealed_at": "2026-11-25T14:19:05Z",
+  "sealed_merkle_root": "7aed7bfc2788b970822dccb58b4d8c1a01501617b4f4cc1870bd7626ca3f37fc",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e275-model-prior-2026-11-25/"
+ },
+ {
+  "bundle": "e274-model-repair-scale-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000233",
+  "sealed_at": "2026-11-25T14:15:32Z",
+  "sealed_merkle_root": "b813f6e47a7de46af082507b9d76ab28bc4502bfd37c8adbe501ef7d7f0729c5",
+  "current_root_matches_seal": true,
+  "files": 17,
+  "live_url": "https://clawx.click/evidence/e274-model-repair-scale-2026-11-25/"
+ },
+ {
+  "bundle": "e273-active-scales-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000231",
+  "sealed_at": "2026-11-25T13:57:17Z",
+  "sealed_merkle_root": "7c8157c1e97ef0aa0b74871a378309a0b16a9726a89cc6834d9c70519e25bf0b",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e273-active-scales-2026-11-25/"
+ },
+ {
+  "bundle": "e270-quotient-organism-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000229",
+  "sealed_at": "2026-11-25T13:46:18Z",
+  "sealed_merkle_root": "3b5e9bd2bb3347884a7c16748f9137ab0e8b054b6bf0acaa0fd4d404761a054b",
+  "current_root_matches_seal": false,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e270-quotient-organism-2026-11-25/"
+ },
+ {
+  "bundle": "e269-complete-identifiability-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000228",
+  "sealed_at": "2026-11-25T13:44:12Z",
+  "sealed_merkle_root": "a5978d92d5bb5a0719744c2f277a41a7bbbf5b5eb9475d55d673d7e4efa4d507",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e269-complete-identifiability-2026-11-25/"
+ },
+ {
+  "bundle": "e271-active-identification-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000227",
+  "sealed_at": "2026-11-25T13:40:09Z",
+  "sealed_merkle_root": "c6c1699dfcbf0ea9e5117f9155e26714b5413c87b004299ddb8ae7674fa02484",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e271-active-identification-2026-11-25/"
+ },
+ {
+  "bundle": "e272-active-identification-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000225",
+  "sealed_at": "2026-11-25T13:37:47Z",
+  "sealed_merkle_root": "4c97b9d8bee45ce1adca8b6b829c3184ab9134e7f8449c204a2d2360c98ba72b",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e272-active-identification-2026-11-25/"
+ },
+ {
+  "bundle": "e268-complete-solver-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000224",
+  "sealed_at": "2026-11-25T13:33:02Z",
+  "sealed_merkle_root": "44471afa788171b02705d68e475ee95bcc408dd6f9d829f613817b546ebb185b",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e268-complete-solver-2026-11-25/"
+ },
+ {
+  "bundle": "e267-canonical-index-v3-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000222",
+  "sealed_at": "2026-11-25T13:22:45Z",
+  "sealed_merkle_root": "0ce7583bd7fa718312c7a344cdae97e425d88844805389a931775ac6b120700f",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e267-canonical-index-v3-2026-11-25/"
+ },
+ {
+  "bundle": "e265-exact-structure-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000221",
+  "sealed_at": "2026-11-25T13:15:45Z",
+  "sealed_merkle_root": "9ba221f4c259ff38867731e8eebdf67e8cd12777f4a1b2c23782e9726bfee236",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e265-exact-structure-2026-11-25/"
+ },
+ {
+  "bundle": "e262-reproducible-organism-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000218",
+  "sealed_at": "2026-11-25T13:07:04Z",
+  "sealed_merkle_root": "1c2511ea3195f0b954e163ac725c26f8d9b0db713ecf6fae5a476ca0864f88dc",
+  "current_root_matches_seal": false,
+  "files": 27,
+  "live_url": "https://clawx.click/evidence/e262-reproducible-organism-2026-11-25/"
+ },
+ {
+  "bundle": "e266-canonical-index-v2-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000217",
+  "sealed_at": "2026-11-25T13:04:05Z",
+  "sealed_merkle_root": "eb30c71b7afba93df079ac0368c6cfea581e6cff84539fdb715db90db311ef70",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e266-canonical-index-v2-2026-11-25/"
+ },
+ {
+  "bundle": "e265-beam-grammar-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000216",
+  "sealed_at": "2026-11-25T12:57:35Z",
+  "sealed_merkle_root": "bc07c58a363c8820dde42ac962c8807c043cb6af3b7ee08e42b5c31abe3b6233",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e265-beam-grammar-2026-11-25/"
+ },
+ {
+  "bundle": "e264-larger-grammar-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000215",
+  "sealed_at": "2026-11-25T12:50:27Z",
+  "sealed_merkle_root": "8d61fe6c15e456eb2d8c456ff823e031f2bcbc5fb5e42d23957480efc1792f0d",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e264-larger-grammar-2026-11-25/"
+ },
+ {
+  "bundle": "e263-heldout-structure-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000213",
+  "sealed_at": "2026-11-25T12:36:04Z",
+  "sealed_merkle_root": "836a62f3ad39c097704d28870dcfdfe9ed0a1529fd56017b208208417d8bb766",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e263-heldout-structure-2026-11-25/"
+ },
+ {
+  "bundle": "e261-dnf-replication-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000212",
+  "sealed_at": "2026-11-25T12:29:05Z",
+  "sealed_merkle_root": "bf99021a9b5750e3d5a0497520328a5bed614610f67e9b70b16af1328b2fbcc4",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e261-dnf-replication-2026-11-25/"
+ },
+ {
+  "bundle": "e258-ultimate-rsi-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000211",
+  "sealed_at": "2026-11-25T12:13:00Z",
+  "sealed_merkle_root": "88a59c0e7c2dfde34d4489c4b5250c8da9d73e2201dab1a9037392716c1c6632",
+  "current_root_matches_seal": false,
+  "files": 29,
+  "live_url": "https://clawx.click/evidence/e258-ultimate-rsi-2026-11-25/"
+ },
+ {
+  "bundle": "e259-dnf-structure-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000210",
+  "sealed_at": "2026-11-25T12:05:05Z",
+  "sealed_merkle_root": "7df7e56368d0da7661b485c8224a446985171ad7f36168d6984cb96b3728cce3",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e259-dnf-structure-2026-11-25/"
+ },
+ {
+  "bundle": "e238-organism-knowledge-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000209",
+  "sealed_at": "2026-11-25T12:01:40Z",
+  "sealed_merkle_root": "76634616a5c274a48d76a012784cf75eb9182c2523ca10682d34683620e87169",
+  "current_root_matches_seal": false,
+  "files": 30,
+  "live_url": "https://clawx.click/evidence/e238-organism-knowledge-2026-11-25/"
+ },
+ {
+  "bundle": "e256-canonical-index-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000207",
+  "sealed_at": "2026-11-25T11:53:57Z",
+  "sealed_merkle_root": "6e7544126238defe47def5b8e2970776308ca3d54c29f573db9e937cc536abbd",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/e256-canonical-index-2026-11-25/"
+ },
+ {
+  "bundle": "e255-graph-cv-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000205",
+  "sealed_at": "2026-11-25T11:44:12Z",
+  "sealed_merkle_root": "c18d1e4e49ed17b172f4816d228a7821ac8cbe29a503c53f9b74ef2e2c59f47e",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e255-graph-cv-2026-11-25/"
+ },
+ {
+  "bundle": "e252-winners-curse-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000204",
+  "sealed_at": "2026-11-25T11:41:34Z",
+  "sealed_merkle_root": "383af59fc6e021f4696503c0d2be99ad6474115923beaf22ae86791591909519",
+  "current_root_matches_seal": true,
+  "files": 207,
+  "live_url": "https://clawx.click/evidence/e252-winners-curse-2026-11-25/"
+ },
+ {
+  "bundle": "e253-nested-cv-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000203",
+  "sealed_at": "2026-11-25T11:33:52Z",
+  "sealed_merkle_root": "37838d9f41d064bcf1e4a6f498a8e73773fa884cbdc30de77a23c1b4c500a76d",
+  "current_root_matches_seal": true,
+  "files": 34,
+  "live_url": "https://clawx.click/evidence/e253-nested-cv-2026-11-25/"
+ },
+ {
+  "bundle": "e248-robust-rsi-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000200",
+  "sealed_at": "2026-11-25T11:10:33Z",
+  "sealed_merkle_root": "73a206e029ab2fa4a8b2a44210c46732c1a677a5280386ad16eac5debbbcdcae",
+  "current_root_matches_seal": false,
+  "files": 34,
+  "live_url": "https://clawx.click/evidence/e248-robust-rsi-2026-11-25/"
+ },
+ {
+  "bundle": "e251-costseq-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000201",
+  "sealed_at": "2026-11-25T11:10:33Z",
+  "sealed_merkle_root": "1cd24bd7bfaec080ee55308c28910c36c331b9335fcb4434e1ab521c738b0d80",
+  "current_root_matches_seal": true,
+  "files": 34,
+  "live_url": "https://clawx.click/evidence/e251-costseq-2026-11-25/"
+ },
+ {
+  "bundle": "e250-synth-checkpoints-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000198",
+  "sealed_at": "2026-11-25T10:45:08Z",
+  "sealed_merkle_root": "47d013f60d4c4e6f37553013c3017607504fbdf5d6d625e56554e76e1c18ac15",
+  "current_root_matches_seal": true,
+  "files": 34,
+  "live_url": "https://clawx.click/evidence/e250-synth-checkpoints-2026-11-25/"
+ },
+ {
+  "bundle": "e249-graph-policies-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000192",
+  "sealed_at": "2026-11-25T04:50:09Z",
+  "sealed_merkle_root": "f0ab701418331871c9a079e4216f190f54d7303c6208af4f87754fde855f5268",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e249-graph-policies-2026-11-25/"
+ },
+ {
+  "bundle": "e247-code-policies-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000189",
+  "sealed_at": "2026-11-25T03:05:02Z",
+  "sealed_merkle_root": "7ccc3b4b7e0cdffdb16a8bbc19ce0c63497075b2513e15f76171436a549db197",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e247-code-policies-2026-11-25/"
+ },
+ {
+  "bundle": "e245-recursive-ast-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000188",
+  "sealed_at": "2026-11-25T02:54:40Z",
+  "sealed_merkle_root": "bccc10ad5e1d0f6672ba539cfc0309af5a5059989cd5cc822a9af4eca4a086af",
+  "current_root_matches_seal": false,
+  "files": 40,
+  "live_url": "https://clawx.click/evidence/e245-recursive-ast-2026-11-25/"
+ },
+ {
+  "bundle": "e244-integer-policy-2026-11-25",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000185",
+  "sealed_at": "2026-11-25T02:27:05Z",
+  "sealed_merkle_root": "8622c156bc5ab511e4ed7eff5c3ecfbbe1289633a7a94d591147fe6469e69ee2",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e244-integer-policy-2026-11-25/"
+ },
+ {
+  "bundle": "e243-breakthrough-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000184",
+  "sealed_at": "2026-11-25T02:25:21Z",
+  "sealed_merkle_root": "92e8c55ffeb588b54d058cae65c9994d6d52d391163c83f23e76b812980cc9e3",
+  "current_root_matches_seal": false,
+  "files": 36,
+  "live_url": "https://clawx.click/evidence/e243-breakthrough-2026-11-25/"
+ },
+ {
+  "bundle": "e242-ood-selectors-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000182",
+  "sealed_at": "2026-11-25T02:00:06Z",
+  "sealed_merkle_root": "41d9274c689f6c09acd3bdedece3fcf99d032508333d960ca54745465f2237e5",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e242-ood-selectors-2026-11-25/"
+ },
+ {
+  "bundle": "e240-unified-organism-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000180",
+  "sealed_at": "2026-11-25T01:48:37Z",
+  "sealed_merkle_root": "9e0cb8fddcc0c9aab18cf2768176b23d4687ccc83c9c6e106c0207426e42bf94",
+  "current_root_matches_seal": false,
+  "files": 29,
+  "live_url": "https://clawx.click/evidence/e240-unified-organism-2026-11-25/"
+ },
+ {
+  "bundle": "e241-model-selectors-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000179",
+  "sealed_at": "2026-11-25T01:44:16Z",
+  "sealed_merkle_root": "3bb3d6163e69f5217ff8a888b7a74dc2ffa6a1f6e0dd17bd7c43ac93ea50ee73",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e241-model-selectors-2026-11-25/"
+ },
+ {
+  "bundle": "e236-knowledge-retention-transfer-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000175",
+  "sealed_at": "2026-11-25T01:15:31Z",
+  "sealed_merkle_root": "fb313b1a887a352fc2efa07b3323a643213eeeab854936dc522cf65cee690e2f",
+  "current_root_matches_seal": false,
+  "files": 47,
+  "live_url": "https://clawx.click/evidence/e236-knowledge-retention-transfer-2026-11-25/"
+ },
+ {
+  "bundle": "e239-model-policies-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000174",
+  "sealed_at": "2026-11-25T01:14:20Z",
+  "sealed_merkle_root": "c2541bbed8a2628080ed5f8a963455bd7e6d0585d83fbf09b41ca5279c4ca947",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e239-model-policies-2026-11-25/"
+ },
+ {
+  "bundle": "e237-campaign-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000171",
+  "sealed_at": "2026-11-25T00:46:57Z",
+  "sealed_merkle_root": "3a30916024f136a9d4872f4ee9722a814c644358457007580faa6c7493887b1e",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e237-campaign-2026-11-25/"
+ },
+ {
+  "bundle": "e237-persistent-organism-2026-11-25",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000170",
+  "sealed_at": "2026-11-25T00:37:58Z",
+  "sealed_merkle_root": "c0fb5fe1eb63ee3f7b660064ef6b6ee54833af9a138a462ca9eb6520eee9196c",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e237-persistent-organism-2026-11-25/"
+ },
+ {
+  "bundle": "e235-coverage-nonidentity-2026-11-24",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000169",
+  "sealed_at": "2026-11-25T00:09:59Z",
+  "sealed_merkle_root": "32153acb7b9430acca698f63f69610c88ec3afb86c60c94a7254b4d82799092f",
+  "current_root_matches_seal": false,
+  "files": 29,
+  "live_url": "https://clawx.click/evidence/e235-coverage-nonidentity-2026-11-24/"
+ },
+ {
+  "bundle": "e234-governed-nonidentity-2026-11-24",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000165",
+  "sealed_at": "2026-11-24T21:35:30Z",
+  "sealed_merkle_root": "88edd9919c58af726dabb047768ae9a8d02be9f0fa1aba61d1aa4be189d9bfc9",
+  "current_root_matches_seal": false,
+  "files": 17,
+  "live_url": "https://clawx.click/evidence/e234-governed-nonidentity-2026-11-24/"
+ },
+ {
+  "bundle": "e233-forensic-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000163",
+  "sealed_at": "2026-11-24T21:04:54Z",
+  "sealed_merkle_root": "61283d6b0c3eb0054addcc1eeff0d7033bedb5c37f3054edcf373d866551e4c0",
+  "current_root_matches_seal": false,
+  "files": 14,
+  "live_url": "https://clawx.click/evidence/e233-forensic-2026-11-24/"
+ },
+ {
+  "bundle": "e232-content-transfer-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000162",
+  "sealed_at": "2026-11-24T21:00:45Z",
+  "sealed_merkle_root": "fe3f31deea03942318766a04da64c404015c32009fdb28aa28c14657b1219a16",
+  "current_root_matches_seal": false,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e232-content-transfer-2026-11-24/"
+ },
+ {
+  "bundle": "e181-compounding-chains-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000159",
+  "sealed_at": "2026-11-24T19:47:50Z",
+  "sealed_merkle_root": "b07d8984f330e45c4fdd7d03d6aeb4f91dc1a0bd940c6c32102b34ff55c33440",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/e181-compounding-chains-2026-11-24/"
+ },
+ {
+  "bundle": "e231-open-world-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000158",
+  "sealed_at": "2026-11-24T19:37:45Z",
+  "sealed_merkle_root": "eafe6f598b13d17f387c660cf776807cd11563837463d1f432c17a778b3741fb",
+  "current_root_matches_seal": false,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e231-open-world-2026-11-24/"
+ },
+ {
+  "bundle": "e205-new-families-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000156",
+  "sealed_at": "2026-11-24T19:04:21Z",
+  "sealed_merkle_root": "c6c21120078bb00edec786a22454d9c13361302b4ec608056128baffc04d2d51",
+  "current_root_matches_seal": false,
+  "files": 13,
+  "live_url": "https://clawx.click/evidence/e205-new-families-2026-11-24/"
+ },
+ {
+  "bundle": "e203-new-families-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000153",
+  "sealed_at": "2026-11-24T18:52:40Z",
+  "sealed_merkle_root": "966125761725981d6afc651dff2e2b308c470d72dc6b9c3317039c7694eed203",
+  "current_root_matches_seal": false,
+  "files": 13,
+  "live_url": "https://clawx.click/evidence/e203-new-families-2026-11-24/"
+ },
+ {
+  "bundle": "e200-library-rules-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000151",
+  "sealed_at": "2026-11-24T18:40:45Z",
+  "sealed_merkle_root": "d53bce61ecd48fb588fc3d7c6341a599233c9e1b6fd7ac8095fa800e55000e64",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/e200-library-rules-2026-11-24/"
+ },
+ {
+  "bundle": "e202-equal-search-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000150",
+  "sealed_at": "2026-11-24T18:29:54Z",
+  "sealed_merkle_root": "01b13f249b41fd03dd18766e2542545a596d4088496c93da66ae9e37ca14af11",
+  "current_root_matches_seal": false,
+  "files": 14,
+  "live_url": "https://clawx.click/evidence/e202-equal-search-2026-11-24/"
+ },
+ {
+  "bundle": "e201-program-disjoint-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000148",
+  "sealed_at": "2026-11-24T18:09:59Z",
+  "sealed_merkle_root": "da769fa8d389d43159c1a915e7ae60ad34e2638e422ff00bb31b02620a17f498",
+  "current_root_matches_seal": false,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e201-program-disjoint-2026-11-24/"
+ },
+ {
+  "bundle": "e196-adaptive-lml-gp-organism-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000147",
+  "sealed_at": "2026-11-24T18:00:58Z",
+  "sealed_merkle_root": "2aaed5342bd7244e533a25c3f15254e565ce6f4566ca107fc75353aeb21d4d66",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/e196-adaptive-lml-gp-organism-2026-11-24/"
+ },
+ {
+  "bundle": "e195-multidomain-rsi-organism-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000145",
+  "sealed_at": "2026-11-24T17:28:18Z",
+  "sealed_merkle_root": "8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/e195-multidomain-rsi-organism-2026-11-24/"
+ },
+ {
+  "bundle": "e187-strengthened-learner-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000144",
+  "sealed_at": "2026-11-24T17:27:56Z",
+  "sealed_merkle_root": "772ab7df5903bf3c5e5459fc1bec795343e63a4aea91bf10657f19013c0054f0",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/e187-strengthened-learner-2026-11-24/"
+ },
+ {
+  "bundle": "e192-drift-recovery-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000143",
+  "sealed_at": "2026-11-24T17:20:55Z",
+  "sealed_merkle_root": "8010e56f3bcd291584e2a8d5c95a26ae00542cd25499b57cabbb6540f98a045e",
+  "current_root_matches_seal": false,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e192-drift-recovery-2026-11-24/"
+ },
+ {
+  "bundle": "e180-prereg-chain-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000142",
+  "sealed_at": "2026-11-24T17:11:15Z",
+  "sealed_merkle_root": "4a6fcf30d73ab4c787dfe1d75aecb1737ac1b2528192bf76a6c5767a4597cc80",
+  "current_root_matches_seal": true,
+  "files": 17,
+  "live_url": "https://clawx.click/evidence/e180-prereg-chain-2026-11-24/"
+ },
+ {
+  "bundle": "e186-compounding-conditions-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000138",
+  "sealed_at": "2026-11-24T16:37:59Z",
+  "sealed_merkle_root": "6885040ab717c5d6f0002df9ccea5268b9d19ab38a1b67b2f668747b3a4dc723",
+  "current_root_matches_seal": false,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/e186-compounding-conditions-2026-11-24/"
+ },
+ {
+  "bundle": "e183-rsi-capability-stack-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000136",
+  "sealed_at": "2026-11-24T16:24:50Z",
+  "sealed_merkle_root": "fcae0c71bee6cb8b190c472a3ce7b6ae70038c88620b6dfeacb740a5412cb44f",
+  "current_root_matches_seal": false,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e183-rsi-capability-stack-2026-11-24/"
+ },
+ {
+  "bundle": "e184-rsi-compounding-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000137",
+  "sealed_at": "2026-11-24T16:24:50Z",
+  "sealed_merkle_root": "9bc11754cd99219795841466473ef19d7e2d6708b24d396d6b51afa2b8d0198c",
+  "current_root_matches_seal": false,
+  "files": 18,
+  "live_url": "https://clawx.click/evidence/e184-rsi-compounding-2026-11-24/"
+ },
+ {
+  "bundle": "e185-audit-of-e184-2026-11-24",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000135",
+  "sealed_at": "2026-11-24T16:23:07Z",
+  "sealed_merkle_root": "9c4d946362746b7210851cb813a68f36495e004ad2ab3f9d522fb7ca8c0c821e",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/e185-audit-of-e184-2026-11-24/"
+ },
+ {
+  "bundle": "e179-compounding-generations-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000131",
+  "sealed_at": "2026-11-24T15:41:22Z",
+  "sealed_merkle_root": "88cae42d5570a318d5c2c4319b716b49d3e71c69d0550f285b5c4956e89825a6",
+  "current_root_matches_seal": false,
+  "files": 14,
+  "live_url": "https://clawx.click/evidence/e179-compounding-generations-2026-11-24/"
+ },
+ {
+  "bundle": "e174-harder-benchmarks-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000128",
+  "sealed_at": "2026-11-24T13:20:41Z",
+  "sealed_merkle_root": "b1fc19a9331954d753081b99b7256482e189cd1ad2fe834bcc034154dedfa66e",
+  "current_root_matches_seal": false,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e174-harder-benchmarks-2026-11-24/"
+ },
+ {
+  "bundle": "e175-advanced-software-math-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000127",
+  "sealed_at": "2026-11-24T13:19:56Z",
+  "sealed_merkle_root": "7cc82ebd9b6315767aa01bf101f595ba173b9f3114cf618edb8548a41ca007f1",
+  "current_root_matches_seal": false,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e175-advanced-software-math-2026-11-24/"
+ },
+ {
+  "bundle": "e173-real-benchmarks-2026-11-24",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000126",
+  "sealed_at": "2026-11-24T12:52:28Z",
+  "sealed_merkle_root": "a7ec1d115829b62a43d39c7f908a96111b568262d437254d5a374531d48a16ce",
+  "current_root_matches_seal": false,
+  "files": 34,
+  "live_url": "https://clawx.click/evidence/e173-real-benchmarks-2026-11-24/"
+ },
+ {
+  "bundle": "e169-document-accuracy-reader-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000124",
+  "sealed_at": "2026-11-24T12:41:10Z",
+  "sealed_merkle_root": "130e7b60f2299648133418564e83d491cd37a9675e2440aa01ee324262a8ee8e",
+  "current_root_matches_seal": false,
+  "files": 35,
+  "live_url": "https://clawx.click/evidence/e169-document-accuracy-reader-2026-11-24/"
+ },
+ {
+  "bundle": "e172-self-improved-process-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000123",
+  "sealed_at": "2026-11-24T12:07:48Z",
+  "sealed_merkle_root": "782393cd9bfd411fdb669dcf6b722607c3a954cd4b5131cfae745a876a6286bd",
+  "current_root_matches_seal": false,
+  "files": 17,
+  "live_url": "https://clawx.click/evidence/e172-self-improved-process-2026-11-24/"
+ },
+ {
+  "bundle": "e170-second-order-rsi-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000122",
+  "sealed_at": "2026-11-24T12:03:28Z",
+  "sealed_merkle_root": "5031cefd2e27fbbb9573f84765dca82bf1a71f1938caeda51edb5c4c609a4c4b",
+  "current_root_matches_seal": false,
+  "files": 17,
+  "live_url": "https://clawx.click/evidence/e170-second-order-rsi-2026-11-24/"
+ },
+ {
+  "bundle": "e168-generalization-firewall-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000115",
+  "sealed_at": "2026-11-24T05:59:51Z",
+  "sealed_merkle_root": "manifest-sha256:95a6b058226eef08b8b5869a0b09ca211688eadedb5e76781511f468be006fb2",
+  "current_root_matches_seal": false,
+  "files": 42,
+  "live_url": "https://clawx.click/evidence/e168-generalization-firewall-2026-11-24/"
+ },
+ {
+  "bundle": "e167-written-vs-chosen-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000114",
+  "sealed_at": "2026-11-24T05:54:49Z",
+  "sealed_merkle_root": "ba6a8678ac66859c26b92c08b63a5cafaf0d719f9d9d8166fa695e0894b85d5a",
+  "current_root_matches_seal": false,
+  "files": 61,
+  "live_url": "https://clawx.click/evidence/e167-written-vs-chosen-2026-11-24/"
+ },
+ {
+  "bundle": "e166-generalization-firewall-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000111",
+  "sealed_at": "2026-11-24T03:54:14Z",
+  "sealed_merkle_root": "manifest-sha256:04436e30d6e63e455b3a2d8b604a41705e2b26aa546d79e52dfe633ade8302ab",
+  "current_root_matches_seal": false,
+  "files": 84,
+  "live_url": "https://clawx.click/evidence/e166-generalization-firewall-2026-11-24/"
+ },
+ {
+  "bundle": "e162-generalization-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000104",
+  "sealed_at": "2026-11-24T02:17:21Z",
+  "sealed_merkle_root": "c5a2f7fbe6c25211be3b82e6a387bed361c065653a018aae37547080bb611147",
+  "current_root_matches_seal": true,
+  "files": 52,
+  "live_url": "https://clawx.click/evidence/e162-generalization-2026-11-23/"
+ },
+ {
+  "bundle": "e164-preregistered-integration-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000103",
+  "sealed_at": "2026-11-24T02:12:15Z",
+  "sealed_merkle_root": "19e5304c9e4caea7d8cb9c881c9b8c7fb009be00900f0c795c8ec2811fb47236",
+  "current_root_matches_seal": false,
+  "files": 29,
+  "live_url": "https://clawx.click/evidence/e164-preregistered-integration-2026-11-24/"
+ },
+ {
+  "bundle": "e163-recursive-generalization-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000102",
+  "sealed_at": "2026-11-24T02:12:06Z",
+  "sealed_merkle_root": "manifest-sha256:dde98889fd34f902eec83781147dedb9e87b02e7f2070b331771eeb1ec451c86",
+  "current_root_matches_seal": false,
+  "files": 45,
+  "live_url": "https://clawx.click/evidence/e163-recursive-generalization-2026-11-24/"
+ },
+ {
+  "bundle": "e165-self-improver-breakthrough-2026-11-24",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000101",
+  "sealed_at": "2026-11-24T02:11:50Z",
+  "sealed_merkle_root": "1095c177ef7762b576e78f33ea2e7f99651b3c94588f063a5e6f114b5357f434",
+  "current_root_matches_seal": false,
+  "files": 32,
+  "live_url": "https://clawx.click/evidence/e165-self-improver-breakthrough-2026-11-24/"
+ },
+ {
+  "bundle": "e155-superorganism-test-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000099",
+  "sealed_at": "2026-11-24T01:14:53Z",
+  "sealed_merkle_root": "c5fee9a64716f8297e89e43a7230c54a62157f80590ecf730c6154d7045ed515",
+  "current_root_matches_seal": true,
+  "files": 28,
+  "live_url": "https://clawx.click/evidence/e155-superorganism-test-2026-11-23/"
+ },
+ {
+  "bundle": "e154-claude-research-phase1-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000090",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "7b99d6a0252d0c081409858cb670be468b00d5c9fd1f9aedb34aca375eaff392",
+  "current_root_matches_seal": true,
+  "files": 25,
+  "live_url": "https://clawx.click/evidence/e154-claude-research-phase1-2026-11-23/"
+ },
+ {
+  "bundle": "e157-research-organism-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000088",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+  "current_root_matches_seal": true,
+  "files": 64,
+  "live_url": "https://clawx.click/evidence/e157-research-organism-2026-11-23/"
+ },
+ {
+  "bundle": "e158-unified-superorganism-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000091",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "995003f377134ce15ba8f60c9bbc64d306b36799797433e51f03d38f66402a38",
+  "current_root_matches_seal": false,
+  "files": 47,
+  "live_url": "https://clawx.click/evidence/e158-unified-superorganism-2026-11-23/"
+ },
+ {
+  "bundle": "e159-meta-rsi-superorganism-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000092",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "31c7fbc324d6377ad593444d778bd57c5305e4967050303b8341ab3d8c910a5a",
+  "current_root_matches_seal": false,
+  "files": 25,
+  "live_url": "https://clawx.click/evidence/e159-meta-rsi-superorganism-2026-11-23/"
+ },
+ {
+  "bundle": "e160-wallbreaker-superorganism-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000089",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "e532a7d396a607f99b6c9d81843c1f5505049970c5775cf155fcbf56c1069d56",
+  "current_root_matches_seal": false,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/e160-wallbreaker-superorganism-2026-11-23/"
+ },
+ {
+  "bundle": "e154-claude-research-r2-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000087",
+  "sealed_at": "2026-11-23T21:15:43Z",
+  "sealed_merkle_root": "adb1d3f9a6a1bd1051d7dd2f36575b8be205865426f37e58d8555cb5e7826887",
+  "current_root_matches_seal": true,
+  "files": 27,
+  "live_url": "https://clawx.click/evidence/e154-claude-research-r2-2026-11-23/"
+ },
+ {
+  "bundle": "e155-superorganism-preregistration-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000086",
+  "sealed_at": "2026-11-23T21:15:43Z",
+  "sealed_merkle_root": "b95afb1137ac2445876da0066c7ff38705538da9bce66fe9daba6253f483f228",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/e155-superorganism-preregistration-2026-11-23/"
+ },
+ {
+  "bundle": "e156-atlas-replication-2026-11-23",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000085",
+  "sealed_at": "2026-11-23T21:15:43Z",
+  "sealed_merkle_root": "e9b6c8276e0f6408b833288a63feffaad4642115c8f5eced92a2ab0408b6f513",
+  "current_root_matches_seal": true,
+  "files": 15,
+  "live_url": "https://clawx.click/evidence/e156-atlas-replication-2026-11-23/"
+ },
+ {
+  "bundle": "e151-self-writing-research-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000084",
+  "sealed_at": "2026-11-23T21:14:05Z",
+  "sealed_merkle_root": "13cdb17c44dbf9a3dfb185dbcfe379ea2d002178e8d61d1135e92133d36dd71e",
+  "current_root_matches_seal": true,
+  "files": 34,
+  "live_url": "https://clawx.click/evidence/e151-self-writing-research-2026-11-23/"
+ },
+ {
+  "bundle": "e152-compounding-code-2026-11-23",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000083",
+  "sealed_at": "2026-11-23T21:13:35Z",
+  "sealed_merkle_root": "97fd1dc619a50efc1dd08a0f89ad408df552c6dc297f58ea97e52ae378e9256a",
+  "current_root_matches_seal": true,
+  "files": 29,
+  "live_url": "https://clawx.click/evidence/e152-compounding-code-2026-11-23/"
+ },
+ {
+  "bundle": "e147-diagnosing-proposer-2026-11-22",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000079",
+  "sealed_at": "2026-11-23T21:11:55Z",
+  "sealed_merkle_root": "04c897be86d428c91fec8eec9783814e7ba560f429eacb8f5b77bc14b4d2074b",
+  "current_root_matches_seal": true,
+  "files": 17,
+  "live_url": "https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/"
+ },
+ {
+  "bundle": "e146-rsi-acceptance-fix-2026-11-22",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000078",
+  "sealed_at": "2026-11-23T21:11:53Z",
+  "sealed_merkle_root": "d2762747153e1762b0551e4194fdc418eba6e426013be7cfbbae492ac1ecfe3b",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/"
+ },
+ {
+  "bundle": "e145-mass-scale-research-2026-11-22",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000077",
+  "sealed_at": "2026-11-23T21:11:50Z",
+  "sealed_merkle_root": "3a99e8fcc9983b2fddd98511cdc174acb4a19ad08b6f2ba5c8f0ff1878780b73",
+  "current_root_matches_seal": true,
+  "files": 51,
+  "live_url": "https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/"
+ },
+ {
+  "bundle": "e136-rsi-2026-11-21",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000076",
+  "sealed_at": "2026-11-23T21:11:27Z",
+  "sealed_merkle_root": "2f9459e5fc1f56e86023102356d159a3ca15b535566ae7e140c8e13728bbc719",
+  "current_root_matches_seal": false,
+  "files": 34,
+  "live_url": "https://clawx.click/evidence/e136-rsi-2026-11-21/"
+ },
+ {
+  "bundle": "e131-rsi-2026-11-21",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000073",
+  "sealed_at": "2026-11-23T21:11:26Z",
+  "sealed_merkle_root": "91b1951f8ccea10ee668271221562d63eb6350b60f550d2349456a695c1eb4a7",
+  "current_root_matches_seal": false,
+  "files": 49,
+  "live_url": "https://clawx.click/evidence/e131-rsi-2026-11-21/"
+ },
+ {
+  "bundle": "e132-rsi-2026-11-21",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000074",
+  "sealed_at": "2026-11-23T21:11:26Z",
+  "sealed_merkle_root": "fdb79edf6191c0fb6cd2e057ee517216904390abcbf9241c8ce5cded0e24f398",
+  "current_root_matches_seal": false,
+  "files": 50,
+  "live_url": "https://clawx.click/evidence/e132-rsi-2026-11-21/"
+ },
+ {
+  "bundle": "e135-rsi-2026-11-21",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000075",
+  "sealed_at": "2026-11-23T21:11:26Z",
+  "sealed_merkle_root": "1e3b573e767bf26bcb67d9149b8ad0e5a1993522c9169aad9d8272c7df706161",
+  "current_root_matches_seal": false,
+  "files": 55,
+  "live_url": "https://clawx.click/evidence/e135-rsi-2026-11-21/"
+ },
+ {
+  "bundle": "e130-rsi-2026-11-21",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000072",
+  "sealed_at": "2026-11-23T21:11:25Z",
+  "sealed_merkle_root": "3f5fdeffbcd48b813fbe669b0dd0e092751b0519a09ef3220d5d4281bda5a690",
+  "current_root_matches_seal": false,
+  "files": 80,
+  "live_url": "https://clawx.click/evidence/e130-rsi-2026-11-21/"
+ },
+ {
+  "bundle": "e129-rsi-2026-11-21",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000071",
+  "sealed_at": "2026-11-23T21:11:24Z",
+  "sealed_merkle_root": "07fdca497a5cc021802919dbec73fee81f422ea3cfc17aa4ee23de49e5782c3f",
+  "current_root_matches_seal": false,
+  "files": 49,
+  "live_url": "https://clawx.click/evidence/e129-rsi-2026-11-21/"
+ }
+]
