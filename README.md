@@ -11,19 +11,30 @@ The early RSI programme: E129 compounding through E300 certificates and exact id
 Engine source is withheld (FIRME AI CORPORATION IP). Verification is record-level. Seals: [cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits).
 
 
-## Audit it in under 60 seconds
+## Audit it yourself
 
 ```bash
 git clone --depth 1 https://github.com/cainstudio/cain-42-early-rsi-e129-e300 && cd cain-42-early-rsi-e129-e300
-pip install cryptography
-python3 verify_all.py            # 60 s: hash every file, check every Merkle root against its OMEGA seal,
-                                 # re-run every fast verifier, then a random sample of slow ones
-CAIN_AUDIT_SEED=my-seed python3 verify_all.py   # you choose the random sample
-python3 verify_all.py --full     # re-run every bundle verifier (slow ones take minutes; see VERIFY_TIMING.json)
-python3 verify_all.py ksr28      # one bundle, full
+python3 -m venv v && v/bin/pip install -r requirements-audit.txt
+v/bin/python verify_all.py --full        # run every bundle's verifier (can take several minutes)
+v/bin/python verify_all.py               # quick: integrity checks; a skipped verifier shows as PARTIAL, not PASS
 ```
 
-`verify_all.py` is ~200 lines of standard-library Python that you can read before running. It never modifies the repo: every verifier runs in a temporary copy. Our own run is in `REFERENCE_RESULTS.json`, so you can compare yours with ours. Failures are printed with their published explanation, not hidden. The last line reads `UNEXPLAINED FAILURES: 0`, or names each unexpected failure.
+For each bundle, `verify_all.py` checks the OMEGA seal's Ed25519 signature, recomputes the Merkle root inside that seal, hashes every file, compares all names and bytes with a signed content ledger, and runs the bundle's own verifier on a clean copy. Exit code 0 means every bundle passed; 1 means a check failed; 2 means something was not checked.
+
+**Our own full run: 142 of 147 PASS, 2 FAIL, 0 PARTIAL, 3 UNSUPPORTED, 0 BLOCKED** (`REFERENCE_RESULTS.json`).
+
+| Not a PASS | State | Why |
+|---|---|---|
+| `e145-mass-scale-research-2026-11-22` | UNSUPPORTED | no_verifier |
+| `e146-rsi-acceptance-fix-2026-11-22` | UNSUPPORTED | no_verifier |
+| `e147-diagnosing-proposer-2026-11-22` | UNSUPPORTED | no_verifier |
+| `e165-self-improver-breakthrough-2026-11-24` | FAIL | candidate source diffs are withheld from the public copy (IP); the bundle verifier requires them |
+| `e295-complete-version-space-2026-11-25` | FAIL | study WITHDRAWN before publication (unsound candidate filter); kept as a record, not cited as evidence |
+
+PASS means the published records are intact and internally consistent. It does not re-run the experiments and is not a third-party review: the seals, ledger, verifiers and this script all come from CAIN-42.
+
+**Correction, 2026-12-07:** kit 1 counted skipped verifiers as passes, did not check seal signatures and did not fail on a root mismatch. Kit 2 fixes this. The earlier results are superseded.
 
 | Bundle | OMEGA seal | Sealed |
 |---|---|---|
